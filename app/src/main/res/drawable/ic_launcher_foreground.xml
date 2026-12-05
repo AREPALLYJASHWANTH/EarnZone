@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle drop shadow under the coin (within 66dp safe zone: center 54,54 radius 28) -->
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M54,28 A28,28 0 1,0 54,84 A28,28 0 1,0 54,28 Z" />
+
+    <!-- Outer Gold Coin Rim -->
+    <path android:pathData="M54,26 A28,28 0 1,0 54,82 A28,28 0 1,0 54,26 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="78"
+                android:endY="78"
+                android:startX="30"
+                android:startY="30"
+                android:type="linear">
+                <item
+                    android:color="#FFE57F"
+                    android:offset="0.0" />
+                <item
+                    android:color="#F5B82E"
+                    android:offset="0.5" />
+                <item
+                    android:color="#C98200"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Embossed Inner Coin Ring -->
+    <path
+        android:fillColor="#D99000"
+        android:pathData="M54,31 A23,23 0 1,0 54,77 A23,23 0 1,0 54,31 Z" />
+
+    <!-- Inner Bright Gold Face -->
+    <path android:pathData="M54,33 A21,21 0 1,0 54,75 A21,21 0 1,0 54,33 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="72"
+                android:endY="72"
+                android:startX="36"
+                android:startY="36"
+                android:type="linear">
+                <item
+                    android:color="#FFD54F"
+                    android:offset="0.0" />
+                <item
+                    android:color="#F4A917"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Stylized Emerald "E" Monogram in Center of Coin -->
+    <path
+        android:fillColor="#0A5C3B"
+        android:pathData="M44,41 H64 V46 H50 V51.5 H61.5 V56.5 H50 V62 H64 V67 H44 Z" />
+
+    <!-- Subtle Top-Left Coin Specular Shine -->
+    <path
+        android:fillColor="#66FFFFFF"
+        android:pathData="M39,39 L42,36 L44,38 L41,41 Z" />
+
+    <!-- Accent Sparkle Star (Top Right of Coin) -->
+    <path
+        android:fillColor="#FFF8DC"
+        android:pathData="M73,31 L74.4,34.6 L78,36 L74.4,37.4 L73,41 L71.6,37.4 L68,36 L71.6,34.6 Z" />
+</vector>

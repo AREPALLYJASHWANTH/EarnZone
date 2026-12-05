@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand: Luminous Emerald (Dark Mode) -->
+    <color name="ez_primary">#34D38B</color>
+    <color name="ez_primary_dark">#0D6E44</color>
+    <color name="ez_primary_light">#5EE7A7</color>
+    <color name="ez_primary_container">#0F3D29</color>
+    <color name="ez_on_primary">#022616</color>
+    <color name="ez_on_primary_container">#C6F7DF</color>
+
+    <!-- Secondary Accent: Warm Gold (Dark Mode) -->
+    <color name="ez_gold">#F5BE42</color>
+    <color name="ez_gold_bright">#FFE07D</color>
+    <color name="ez_gold_dark">#C48800</color>
+    <color name="ez_gold_container">#3D2D0A</color>
+    <color name="ez_on_gold">#2A1A00</color>
+    <color name="ez_on_gold_container">#FFEAB0</color>
+
+    <!-- Neutral Surfaces (Dark Mode) -->
+    <color name="ez_background">#0B1410</color>
+    <color name="ez_surface">#121F19</color>
+    <color name="ez_surface_elevated">#192A22</color>
+    <color name="ez_surface_variant">#1D3027</color>
+    <color name="ez_on_surface">#E8F4ED</color>
+    <color name="ez_on_surface_variant">#9DB5A8</color>
+    <color name="ez_outline">#2C4438</color>
+    <color name="ez_divider">#1F332A</color>
+    <color name="ez_shimmer_base">#1E3128</color>
+
+    <!-- Semantic Status Colors (Dark Mode) -->
+    <color name="ez_success">#3BD688</color>
+    <color name="ez_success_bg">#113825</color>
+    <color name="ez_warning">#FFB74D</color>
+    <color name="ez_warning_bg">#3B2909</color>
+    <color name="ez_error">#FF7373</color>
+    <color name="ez_error_bg">#3D1616</color>
+    <color name="ez_info">#64B5F6</color>
+    <color name="ez_info_bg">#122940</color>
+
+    <!-- Feature Accents (Dark Mode) -->
+    <color name="ez_card_spin_bg">#112A1F</color>
+    <color name="ez_card_scratch_bg">#2B2412</color>
+    <color name="ez_card_video_bg">#132336</color>
+    <color name="ez_card_tasks_bg">#221B33</color>
+</resources>

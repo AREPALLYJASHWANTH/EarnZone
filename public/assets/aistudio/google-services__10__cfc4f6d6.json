@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "21412994950",
+    "firebase_url": "https://itistudymhbd-default-rtdb.firebaseio.com",
+    "project_id": "itistudymhbd",
+    "storage_bucket": "itistudymhbd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:21412994950:android:2e75388e6bdfc17895d607",
+        "android_client_info": {
+          "package_name": "com.earnzone.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "21412994950-adqq1treqgp1uu11ndh1ktp6g5oq4mkr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.earnzone.app",
+            "certificate_hash": "0eb00f425610ff5bd14a24cdb58ee58a333273c7"
+          }
+        },
+        {
+          "client_id": "21412994950-9oucvgm3e14lmh918ti61g4bcmsugeds.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbaurGwpwJWkYYIyfaZG8eteO7pJfzbmA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "21412994950-9oucvgm3e14lmh918ti61g4bcmsugeds.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

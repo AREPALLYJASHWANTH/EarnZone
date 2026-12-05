@@ -1,0 +1,6 @@
+{
+  "name": "EarnZone",
+  "description": "EarnZone rewards app with daily streaks, spin wheel, scratch cards, tasks, tournaments, lucky draws, referrals, and wallet withdrawals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

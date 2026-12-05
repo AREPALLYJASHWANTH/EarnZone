@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Least-privilege permissions (Photo Picker requires zero storage permissions) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:name=".EarnZoneApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EarnZone"
+        tools:targetApi="36">
+
+        <!-- Default FCM Notification Channel & Color -->
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="@string/default_notification_channel_id" />
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_color"
+            android:resource="@color/ez_primary" />
+
+        <!-- Launcher Splash Activity -->
+        <activity
+            android:name=".ui.splash.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.EarnZone.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Auth & Onboarding -->
+        <activity android:name=".ui.splash.LoginActivity" android:exported="false" />
+        <activity android:name=".ui.splash.OnboardingActivity" android:exported="false" />
+
+        <!-- Main Shell & Daily Streak -->
+        <activity android:name=".ui.main.MainActivity" android:exported="false" android:launchMode="singleTop" />
+        <activity android:name=".ui.main.DailyStreakActivity" android:exported="false" />
+
+        <!-- Earn -->
+        <activity android:name=".ui.earn.WatchVideoActivity" android:exported="false" />
+
+        <!-- Tasks -->
+        <activity android:name=".ui.tasks.TasksActivity" android:exported="false" />
+        <activity android:name=".ui.tasks.TaskDetailActivity" android:exported="false" />
+
+        <!-- Wallet -->
+        <activity android:name=".ui.wallet.WithdrawActivity" android:exported="false" />
+
+        <!-- Compete -->
+        <activity android:name=".ui.compete.TournamentDetailActivity" android:exported="false" />
+        <activity android:name=".ui.compete.LuckyDrawActivity" android:exported="false" />
+        <activity android:name=".ui.compete.LevelsAchievementsActivity" android:exported="false" />
+
+        <!-- Social & Support -->
+        <activity android:name=".ui.social.ReferralActivity" android:exported="false" />
+        <activity android:name=".ui.social.SupportActivity" android:exported="false" />
+        <activity android:name=".ui.social.TicketChatActivity" android:exported="false" />
+        <activity android:name=".ui.social.FaqActivity" android:exported="false" />
+
+        <!-- Notifications, Settings & Profile -->
+        <activity android:name=".ui.account.NotificationsActivity" android:exported="false" />
+        <activity android:name=".ui.account.NotificationSettingsActivity" android:exported="false" />
+        <activity android:name=".ui.account.ProfileSettingsActivity" android:exported="false" />
+
+        <!-- Firebase Cloud Messaging Service -->
+        <service
+            android:name=".fcm.EarnZoneMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <!-- Secure FileProvider for Referral Preview Card Sharing -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+</manifest>

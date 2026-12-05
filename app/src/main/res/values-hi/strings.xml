@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EarnZone</string>
+    <string name="currency_label">कॉइन्स</string>
+
+    <string name="action_back">वापस</string>
+    <string name="action_retry">पुनः प्रयास करें</string>
+    <string name="action_ok">ठीक है</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_exit">बाहर निकलें</string>
+    <string name="action_understood">समझ गया</string>
+    <string name="action_allow">अनुमति दें</string>
+    <string name="action_not_now">अभी नहीं</string>
+    <string name="action_skip">छोड़ें</string>
+    <string name="action_next">आगे</string>
+    <string name="action_get_started">शुरू करें</string>
+    <string name="action_claim">क्लेम करें</string>
+    <string name="action_collect">कलेक्ट करें</string>
+    <string name="action_see_all">सभी देखें</string>
+    <string name="action_enter">प्रवेश करें</string>
+    <string name="action_share">शेयर करें</string>
+    <string name="action_load_more">और लोड करें</string>
+    <string name="action_send">भेजें</string>
+    <string name="action_logout">लॉग आउट</string>
+    <string name="action_update_now">अभी अपडेट करें</string>
+    <string name="action_mark_all_read">सभी पढ़ा हुआ मार्क करें</string>
+    <string name="copied_to_clipboard">क्लिपबोर्ड पर कॉपी हो गया</string>
+
+    <string name="status_claimed">क्लेम किया गया</string>
+    <string name="status_today">आज</string>
+    <string name="status_upcoming">आगामी</string>
+    <string name="status_pending">पेंडिंग</string>
+    <string name="status_approved">स्वीकृत</string>
+    <string name="status_rejected">अस्वीकृत</string>
+    <string name="status_rewarded">रिवॉर्ड मिला</string>
+    <string name="status_open">खुला</string>
+    <string name="status_closed">बंद</string>
+    <string name="status_unlocked">अनलॉक</string>
+    <string name="status_in_progress">प्रगति में</string>
+
+    <string name="error_generic">कुछ गलत हो गया। कृपया पुनः प्रयास करें।</string>
+    <string name="error_offline">आप ऑफ़लाइन हैं। कृपया इंटरनेट कनेक्शन जांचें।</string>
+    <string name="ad_unavailable_try_again">अभी रिवॉर्डेड विज्ञापन उपलब्ध नहीं है। थोड़ी देर बाद प्रयास करें।</string>
+    <string name="ad_watch_full_required">कॉइन्स पाने के लिए कृपया पूरा वीडियो विज्ञापन देखें।</string>
+    <string name="action_watch_ad_double_reward">रिवॉर्ड दोगुना करने के लिए 1 विज्ञापन देखें</string>
+
+    <string name="splash_tagline">खेलें, टास्क पूरा करें और कॉइन्स कमाएं</string>
+    <string name="maintenance_title">मेंटेनेंस जारी है</string>
+    <string name="force_update_title">अपडेट आवश्यक है</string>
+    <string name="banned_title">खाता निलंबित</string>
+    <string name="frozen_title">खाता समीक्षाधीन है</string>
+
+    <string name="login_welcome_title">जारी रखने के लिए साइन इन करें</string>
+    <string name="action_sign_in_google">Google से साइन इन करें</string>
+    <string name="register_complete_title">पंजीकरण पूरा करें</string>
+    <string name="consent_age_18">मैं पुष्टि करता/करती हूँ कि मेरी आयु 18 वर्ष या उससे अधिक है।</string>
+    <string name="consent_privacy_terms">मैं गोपनीयता नीति और सेवा की शर्तों को स्वीकार करता/करती हूँ।</string>
+    <string name="privacy_policy">गोपनीयता नीति</string>
+    <string name="terms_of_service">सेवा की शर्तें</string>
+    <string name="action_complete_registration">EarnZone खाता बनाएं</string>
+
+    <string name="nav_home">होम</string>
+    <string name="nav_spin">स्पिन</string>
+    <string name="nav_scratch">स्क्रैच</string>
+    <string name="nav_tournaments">टूर्नामेंट</string>
+    <string name="nav_wallet">वॉलेट</string>
+    <string name="nav_tasks">टास्क</string>
+
+    <string name="home_earn_now">कमाई के तरीके</string>
+    <string name="feature_watch_video">वीडियो देखें</string>
+    <string name="feature_spin_wheel">स्पिन व्हील</string>
+    <string name="feature_scratch_card">स्क्रैच कार्ड</string>
+    <string name="feature_tasks">टास्क</string>
+    <string name="home_featured_tasks">फीचर्ड टास्क</string>
+    <string name="daily_streak_title">डेली स्ट्रीक</string>
+    <string name="action_claim_daily_bonus">दैनिक बोनस क्लेम करें</string>
+    <string name="action_watch_ad_spin">विज्ञापन देखें और स्पिन करें</string>
+    <string name="action_watch_ad_scratch">विज्ञापन देखें और कार्ड अनलॉक करें</string>
+    <string name="action_watch_rewarded_video">रिवॉर्डेड वीडियो विज्ञापन देखें</string>
+
+    <string name="wallet_available_balance">उपलब्ध बैलेंस</string>
+    <string name="action_withdraw_now">कॉइन्स निकालें</string>
+    <string name="wallet_calculator_title">कॉइन्स से रुपये कैलकुलेटर</string>
+    <string name="withdrawal_rules_title">निकासी के नियम</string>
+    <string name="tab_transactions">लेनदेन</string>
+    <string name="tab_withdrawals">निकासी</string>
+    <string name="withdraw_title">निकासी का अनुरोध करें</string>
+
+    <string name="tournaments_title">टूर्नामेंट</string>
+    <string name="lucky_draw_title">लकी ड्रॉ</string>
+    <string name="levels_title">लेवल और उपलब्धियां</string>
+    <string name="referral_title">रेफर करें और कमाएं</string>
+    <string name="referral_rule_message_format">जब आपका मित्र %1$d कॉइन्स कमाता है या %2$d टास्क पूरा करता है, तब रिवॉर्ड दिया जाता है।</string>
+    <string name="support_title">सहायता</string>
+    <string name="faq_title">सामान्य प्रश्न और यह कैसे काम करता है</string>
+    <string name="notifications_title">सूचनाएं</string>
+    <string name="notif_settings_title">सूचना सेटिंग्स</string>
+    <string name="profile_settings_title">प्रोफ़ाइल और सेटिंग्स</string>
+    <string name="setting_dark_mode">डार्क मोड</string>
+    <string name="setting_language">भाषा</string>
+    <string name="action_delete_account">मेरा खाता हटाएं</string>
+</resources>

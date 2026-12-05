@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#E8A417"
+                android:centerColor="#FFD54F"
+                android:endColor="#C98200" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+    <item
+        android:width="84dp"
+        android:height="84dp"
+        android:drawable="@drawable/ic_coin"
+        android:gravity="center" />
+</layer-list>
