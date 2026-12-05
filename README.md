@@ -84,6 +84,17 @@ gradle :app:bundleRelease
 ```
 Output: `app/build/outputs/bundle/release/app-release.aab`
 
+### Building APK Automatically in GitHub Actions
+A workflow is configured at `.github/workflows/build-apk.yml`:
+1. Push this project to GitHub (via **Push to GitHub** in AI Studio or `git push` to `main`/`master`).
+2. Open your repository's **Actions → Build EarnZone APK** tab to run the workflow or view the automatic build.
+3. Download **`EarnZone-debug-apk`** from the workflow run's **Artifacts** section.
+4. For signed **Release APK & AAB** builds, add three secrets under **Repository Settings → Secrets and variables → Actions**:
+   - `KEYSTORE_BASE64`: base64-encoded `.jks` keystore (`base64 -w 0 my-upload-key.jks`, key alias `upload`)
+   - `STORE_PASSWORD`: keystore password
+   - `KEY_PASSWORD`: key password
+   Then click **Run workflow** and select `release` or `both`.
+
 ---
 
 ## 5. Google Play Store Release Checklist
