@@ -89,11 +89,20 @@ A workflow is configured at `.github/workflows/build-apk.yml`:
 1. Push this project to GitHub (via **Push to GitHub** in AI Studio or `git push` to `main`/`master`).
 2. Open your repository's **Actions → Build EarnZone APK** tab to run the workflow or view the automatic build.
 3. Download **`EarnZone-debug-apk`** from the workflow run's **Artifacts** section.
-4. For signed **Release APK & AAB** builds, add three secrets under **Repository Settings → Secrets and variables → Actions**:
-   - `KEYSTORE_BASE64`: base64-encoded `.jks` keystore (`base64 -w 0 my-upload-key.jks`, key alias `upload`)
+### Publishing a Signed Release APK on GitHub Releases
+A release workflow is configured at `.github/workflows/release-apk.yml`:
+1. Generate a release upload keystore (if you do not have one yet) with alias `upload`:
+   ```bash
+   keytool -genkeypair -v -keystore my-upload-key.jks -alias upload -keyalg RSA -keysize 2048 -validity 10000
+   base64 -w 0 my-upload-key.jks
+   ```
+   Also register its SHA-1/SHA-256 fingerprint in Firebase Console for Google Sign-In.
+2. Add three secrets under **Repository Settings → Secrets and variables → Actions**:
+   - `KEYSTORE_BASE64`: the base64 output of `my-upload-key.jks`
    - `STORE_PASSWORD`: keystore password
    - `KEY_PASSWORD`: key password
-   Then click **Run workflow** and select `release` or `both`.
+3. Trigger a GitHub Release either by pushing a version tag (`git tag v1.0.0 && git push origin v1.0.0`) or from **Actions → Release EarnZone APK → Run workflow**.
+4. The signed `EarnZone-<tag>-release.apk`, `EarnZone-<tag>-release.aab`, and `SHA256SUMS.txt` will be published directly to your repository's **Releases** page.
 
 ---
 
