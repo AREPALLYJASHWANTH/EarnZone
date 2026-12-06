@@ -36,6 +36,12 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Restore Firebase config from tracked project asset
+        run: |
+          if [ ! -f app/google-services.json ]; then
+            cp public/assets/aistudio/google-services__10__cfc4f6d6.json app/google-services.json
+          fi
+
       - name: Resolve release metadata
         id: meta
         env:
